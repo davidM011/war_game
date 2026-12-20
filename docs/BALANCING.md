@@ -1,6 +1,6 @@
 # Evidência da abertura
 
-[Análise inicial](../Dossie/Analise.md) → hipótese de espera vantajosa → controle com e sem compras. A reexecução de 20/12/2026 reproduziu os mesmos bytes do Ciclo 01. O conjunto local inclui Dossie/Ciclo01.md, Dossie/Ciclo01.jsonl e tests/Opening.gd. Publicação separada pendente. Esta síntese permite revisar a conclusão sem esses arquivos.
+[Análise inicial](../Dossie/Analise.md) → hipótese de espera vantajosa → controle com e sem compras. A reexecução de 20/12/2026 reproduziu os mesmos bytes do Ciclo 01. A entrega separada inclui Dossie/Ciclo01.md, Dossie/Ciclo01.jsonl e tests/Opening.gd. Referências fixas na proposta abaixo. Esta síntese permite revisar a conclusão sem esses arquivos.
 
 Duas origens militares × dois alvos × sete políticas = 28 combinações. Sementes 41, 73 e 109 para variação de dano. São 84 execuções relacionadas. O grupo azul marcha inteiro, sem novos comandos ou compras depois da declaração. A IA usa o comportamento vigente.
 
