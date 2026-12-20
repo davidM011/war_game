@@ -1,0 +1,5 @@
+truck.glb contém o caminhão do Tripo com a malha descomprimida para a Godot.
+truck.original.glb.bak preserva o arquivo original com compressão Meshopt.
+O jogo usa o caminhão procedural quando o GLB está ausente.
+Modelo do Tripo Studio 01a290fc-e47e-7b95-95b9-51e563eaab16
+Exportação 01a290fd-31de-7a87-b9c6-d5c316bf783f

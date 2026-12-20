@@ -1,0 +1,8 @@
+.godot/
+*.zip
+*.log
+*.bak
+*.exe
+*.url
+.env*
+export_credentials.cfg
