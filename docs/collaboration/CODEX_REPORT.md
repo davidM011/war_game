@@ -1,4 +1,4 @@
-﻿# F0-01 · Auditoria e governança · 20/12/2026
+# F0-01 · Auditoria e governança · 20/12/2026
 
 **Referência funcional** 459a80a1aa09d9d9d9818357b29327b491a14919. **Base documental local** ae0b24c. Branch docs/project-foundation. Tag local fase0-base-459a80a. Cópias verificadas em .git/fase0-459a80a dos três arquivos não rastreados e quatro saídas de Preview. A tag não inclui esses arquivos. Não houve envio remoto.
 
@@ -29,3 +29,11 @@ Recomendo [B02 e preparação de B03](../BACKLOG.md), com aprovação prévia. O
 ## Texto para encaminhar ao ChatGPT
 
 > Revise a Fase 0 de Fronteira Boreal. A base funcional é 459a80a. Consulte os anexos locais ou a branch publicada que eu indicar. Veja primeiro docs/TECHNICAL_AUDIT.md, BALANCING.md, PROJECT_VISION.md, ROADMAP.md e collaboration/CHATGPT_REVIEW.md dentro de docs, além das imagens em Dossie. Em 28 combinações e três sementes, a abertura paralela mobilizou em 42 s e venceu nas quatro rotas antes da defesa. Esperar sem recrutar perdeu 23 de 24 execuções relacionadas. Esperar recrutando também permitiu vencer. Avalie se a janela premia surpresa ou elimina decisões, se a primeira conquista urbana deve encerrar a partida e quais medições humanas devem preceder ajustes. Questione a sequência proposta e indique o que não conseguiu acessar.
+
+## F0.1 · 20/12/2026 · publicação para revisão
+
+Base funcional 459a80a e documentação anterior 5bc0af5. Objetivo autorizado em [D-0003](../DECISIONS.md). Conferidos histórico, permissões, origem, arquivos ignorados, tag de base e conteúdo das duas entregas. A e B compartilham a base e não dependem de merge entre si.
+
+A preserva os dois commits de documentação. Atualizados governança, histórico, estado, decisões, planejamento de balanceamento e os três registros de colaboração. B contém exclusivamente os três arquivos anteriores em [284e1a8](https://github.com/davidM011/war_game/commit/284e1a81873dc78b277dd6c7b2bb06428019371e). Os blobs conferem byte a byte com as cópias de segurança. Conferidos 84 registros e 54 sem ordens. Não se repetiu a simulação que sobrescreve dados. Resultados de execução anteriores constam em [testes](../TESTING.md).
+
+Risco principal — confundir ausência de registro com falha da IA. [GPT-REVIEW-001](CHATGPT_REVIEW.md) distingue parecer sobre o relatório e revisão pendente dos arquivos. Perguntas para a revisão — quais sinais comprovam oportunidade real e que divergências de inicialização invalidariam a matriz? Recomenda-se revisar [o desenho do ensaio](../BALANCING.md#proposta-de-fase-1) antes de decidir sobre execução. Nenhuma autorização para iniciar a Fase 1.

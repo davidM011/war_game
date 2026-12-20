@@ -11,4 +11,4 @@
 | Apresentação | HUD, modelos, caminhão, partículas, materiais e shaders | Legibilidade e desempenho sem validação ampla |
 | Entrega | Scripts de teste e galeria real | Não localizados salvamento de partida, áudio integrado nem configuração de exportação versionada |
 
-A [auditoria](TECHNICAL_AUDIT.md) registra evidências. [Roadmap](ROADMAP.md) traz hipóteses de evolução. Os três arquivos de abertura estão locais e não integram o commit de referência. Não confundir reproduzir o teste com validar diversão, acessibilidade ou viabilidade comercial.
+A [auditoria](TECHNICAL_AUDIT.md) registra evidências. [Roadmap](ROADMAP.md) traz hipóteses de evolução. Os três arquivos de abertura estão na [entrega B](https://github.com/davidM011/war_game/tree/284e1a81873dc78b277dd6c7b2bb06428019371e), separada da referência funcional. Não confundir reproduzir o teste com validar diversão, acessibilidade ou viabilidade comercial.

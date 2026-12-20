@@ -20,3 +20,7 @@
 Manter main estável. Separar docs/project-foundation de test/opening-balance, com commits pequenos e revisões independentes. Antes de publicar conferir status, índice, histórico, ignorados, informações sensíveis, branch, URL e permissões no destino. Conferir novamente divergência com main. Nenhuma permissão remota foi inferida nesta auditoria.
 
 Com autorização, abrir issues para itens do backlog com evidência, reprodução, critério de aceite e dependências. Usar uma área como gameplay, ai, architecture ou testing e estado needs-review. Reservar approved para aprovação explícita. Agrupar por marco do roadmap validado. Cada PR deve registrar resumo, justificativa, limites, riscos, testes, reprodução e ponto de recuperação. Revisão do proprietário antes de merge. Não publicar dados privados de sessões humanas.
+
+## D-0003 · 2026-12-20 · autorização limitada
+
+O proprietário autorizou publicar a documentação em docs/project-foundation e as três evidências originais em test/opening-balance-cycle01, com dois PRs em rascunho contra main. A separação permite auditar as entregas de forma independente e mantém a referência funcional. Em vez de integrar os resultados à documentação, usar links fixados no commit de evidências. Nenhum merge, ajuste funcional ou início da Fase 1 autorizado. Aguardar revisão conjunta.
