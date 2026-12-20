@@ -1,4 +1,16 @@
-﻿# Fronteira Boreal
+# Fronteira Boreal
+
+## Desenvolvimento colaborativo
+
+[Estado atual](docs/DEVELOPMENT_STATUS.md) · [Auditoria](docs/TECHNICAL_AUDIT.md) · [Próxima sessão](docs/collaboration/NEXT_SESSION.md) · [Relatório do Codex](docs/collaboration/CODEX_REPORT.md)
+
+- **Produto** — [Visão](docs/PROJECT_VISION.md), [regras](docs/GAME_DESIGN.md), [balanceamento](docs/BALANCING.md), [interface](docs/UI_UX.md).
+- **Sistemas** — [Economia](docs/ECONOMY.md), [logística](docs/LOGISTICS.md), [combate](docs/COMBAT.md), [IA](docs/AI_DESIGN.md).
+- **Engenharia** — [Arquitetura](docs/ARCHITECTURE.md), [testes](docs/TESTING.md), [desempenho](docs/PERFORMANCE.md), [arte](docs/ART_DIRECTION.md), [recursos e licenças](docs/ASSET_PIPELINE.md).
+- **Planejamento** — [Roadmap proposto](docs/ROADMAP.md), [backlog](docs/BACKLOG.md), [decisões](docs/DECISIONS.md), [revisão externa](docs/collaboration/CHATGPT_REVIEW.md).
+- **Continuidade** — [Protocolo](AGENTS.md) e [histórico](CHANGELOG.md).
+
+## Protótipo
 
 Protótipo de estratégia em tempo real com pausa, desenvolvido em Godot 4.8 e GDScript. A Aliança Azul e a Liga Rubra começam com duas cidades cada. **Vence quem controlar três das quatro cidades.**
 
